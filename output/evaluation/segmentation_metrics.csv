@@ -1,0 +1,2 @@
+model,k,max_iter,silhouette_score
+KMeans Clustering,5,20,0.6957242116123983

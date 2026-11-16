@@ -1,0 +1,2 @@
+model,rank,max_iter,reg_param,alpha,rmse
+ALS Collaborative Filtering,10,10,0.1,1.0,6.5405904420245395

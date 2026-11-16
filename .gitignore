@@ -7,7 +7,7 @@ data/raw/*.xlsx
 data/raw/*.zip
 data/processed/
 models/
-output/
+# output/ — tracked for Streamlit Cloud deployment
 logs/*.log
 screenshots/*.png
 reports/*.pdf
@@ -16,4 +16,3 @@ reports/*.pdf
 dist/
 build/
 .ipynb_checkpoints/
-*.parquet

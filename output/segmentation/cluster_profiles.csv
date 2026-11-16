@@ -1,0 +1,6 @@
+cluster,customer_count,avg_recency,avg_frequency,avg_monetary,avg_order_value,avg_unique_products,avg_active_days,segment_name
+0,3059,45.6,4.4,1851.72,30.21,67.4,4.4,Recent / Promising
+1,1,10.0,1228.0,1383272.02,12.68,3293.0,1136.0,VIP / Champions
+2,1,326.0,1.0,77183.6,77183.6,1.0,1.0,At Risk High-Value
+3,1098,224.4,1.5,545.51,52.86,23.7,1.5,Hibernating / Inactive
+4,15,15.1,71.3,97269.79,126.53,741.0,70.9,Loyal Customers

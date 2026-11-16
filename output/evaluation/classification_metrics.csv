@@ -1,0 +1,4 @@
+model,auc_roc,auc_pr,accuracy,precision,recall,f1,train_time_sec
+Random Forest,0.7555,0.3897,0.8679,0.8349,0.8679,0.826,14.49
+Logistic Regression,0.7418,0.3401,0.8641,0.8162,0.8641,0.8059,39.23
+Gradient-Boosted Trees,0.7295,0.329,0.8705,0.8415,0.8705,0.8342,16.15
